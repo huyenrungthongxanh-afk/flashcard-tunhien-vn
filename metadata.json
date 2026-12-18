@@ -1,0 +1,6 @@
+{
+  "name": "Tự nhiên Việt Nam — Thẻ học thông minh",
+  "description": "Bộ 30 thẻ học tương tác về Tự nhiên Việt Nam tích hợp mã QR, video minh họa, trắc nghiệm tức thì và xuất PDF A4 hai mặt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
